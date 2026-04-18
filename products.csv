@@ -1,0 +1,9 @@
+product_id,product_name,category,price,cost
+P001,Laptop 14,Electronics,3200,2800
+P002,Phone X,Electronics,2400,2100
+P003,Headphones,Electronics,350,220
+P004,Sneakers,Fashion,420,250
+P005,Backpack,Fashion,180,95
+P006,Coffee Maker,Home,260,170
+P007,Desk Lamp,Home,120,70
+P008,Notebook Pack,Stationery,35,12

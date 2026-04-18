@@ -1,0 +1,13 @@
+customer_id,name,city,age,gender,signup_date
+C001,Ahmed,Riyadh,24,M,2023-11-10
+C002,Sara,Jeddah,29,F,2023-12-01
+C003,Faisal,Dammam,35,M,2024-01-15
+C004,Nora,Riyadh,27,F,2024-01-20
+C005,Khalid,Makkah,31,M,2024-02-02
+C006,Lama,Madinah,26,F,2024-02-14
+C007,Omar,Jeddah,41,M,2024-03-03
+C008,Huda,Riyadh,22,F,2024-03-22
+C009,Tariq,Dammam,38,M,2024-04-05
+C010,Mona,Khobar,33,F,2024-04-18
+C011,Yousef,Riyadh,28,M,2024-05-01
+C012,Abeer,Jeddah,30,F,2024-05-12
